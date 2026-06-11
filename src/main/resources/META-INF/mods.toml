@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="MIT"
+issueTrackerURL="https://github.com/boss0007000/Realistic-Minecraft/issues"
+
+[[mods]]
+    modId="eateverything"
+    version="${file.jarVersion}"
+    displayName="Eat Everything"
+    description='''
+        Makes every item in Minecraft edible!
+        Right-click and hold with any non-food item to eat it.
+        Each item restores a small amount of hunger (one drumstick).
+        Works with vanilla items and most modded items too.
+    '''
+
+[[dependencies.eateverything]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.eateverything]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
